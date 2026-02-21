@@ -1,0 +1,4 @@
+create an app that generates a menu, where you can filter out values, like beef or chicken. and when you select(or type a value) it should filter out the list to only show the beef or chicken or whatever value you used.
+you will have to generate your own data here, meaning create own json file or it can be in a big object like intodays examples
+it doesn't need to look b-e-a-uuutiful but it atleast needs to be organized, so use your flex or grid
+code needs to be in typescript and fully typed, i dont want to see any or else R5
